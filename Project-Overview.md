@@ -34,7 +34,7 @@ The build system used for this Project is Buildroot.
 Two BeagleBone Black will be used to develop this project.
 
 # Open Source Projects Used
-* Buildroot
+Other than the Buildroot environment, several open-source sources useful for the project are listed below. Nevertheless, the implementation will not contain leveraged code.
 * UART (TODO)
 * SPI (TODO)
 
