@@ -24,7 +24,8 @@ This project aims to put into practice all the knowledge learned in ECEN 5713 - 
 * To give a complete interface to user-space to fully manage a hardware device
 * To merge all the background in bare-metal software development with the OS concepts learned in this course
 
-## Block Diagram (TODO)
+## Block Diagram
+![Final Project block iagram](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/blob/master/wiki/blockdiagram.JPG)
 
 # Target Build System
 The build system used for this Project is Buildroot. 
