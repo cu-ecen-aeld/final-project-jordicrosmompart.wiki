@@ -58,11 +58,12 @@ Does not apply
 
 # Group Overview
 * Guruprashanth Krishnakumar (gukr5411@colorado.edu)
-  * TODO
-  * TODO
-* Jordi Cros Mompart (jocr9426@colorado.edu):
-  * TODO
-  * TODO
+  * UART Driver Design and Development
+  * Heart Rate Monitoring Server
+* Jordi Cros Mompart - Firmware Engineer with focus on Embedded Systems - (jocr9426@colorado.edu):
+  * Buildroot environment bringup
+  * HM-11 Driver design and development (file ops interface, communication with UART driver)
+  * Heart Rate Monitoring Client
 
 # Schedule Page
 The schedule page can be found at [Schedule](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/wiki/Schedule)
