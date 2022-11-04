@@ -35,8 +35,8 @@ Two BeagleBone Black will be used to develop this project.
 
 # Open Source Projects Used
 Other than the Buildroot environment, several open-source sources useful for the project are listed below. Nevertheless, the implementation will not contain leveraged code.
-* UART (TODO)
-* SPI (TODO)
+* UART [Akshay Patwaradhan's UART work on BeagleBone](https://github.com/AkshayPatwardhan/BBB-UART) and [Alex Rhodes' UART work on BeagleBone](https://alexrhodes.io/blog/post/22/)
+* SPI: [Sumik Chakka's SPI work on BeagleBone](https://github.com/sumikchakka/beaglebone-black)
 
 # Previously Discussed Content
 * LKM character driver development (Assignments 7-9, development of aesd-char-driver)
