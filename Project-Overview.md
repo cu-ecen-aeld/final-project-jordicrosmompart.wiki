@@ -57,7 +57,7 @@ Does not apply
 * LKM/Application source code is hosted at https://github.com/cu-ecen-aeld/final-project-GuruprashanthKrishnakumar
 
 # Group Overview
-* Guruprashanth Krishnakumar (gukr5411@colorado.edu)
+* Guruprashanth Krishnakumar - Embedded Firmware Engineer - (gukr5411@colorado.edu)
   * UART Driver Design and Development
   * Heart Rate Monitoring Server
 * Jordi Cros Mompart - Firmware Engineer with focus on Embedded Systems - (jocr9426@colorado.edu):
