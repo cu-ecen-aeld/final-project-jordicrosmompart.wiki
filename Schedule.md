@@ -9,8 +9,8 @@
 | Sprint 3 | ❌ | Guruprashanth Krishnakumar | [User-space server socket application implementation](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/issues/6) | 
 | Sprint 3 | ❌ | Jordi Cros Mompart | [User-space client socket application implementation](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/issues/7) | 
 | Stretch | ❌ |  | [SPI device driver implementation](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/issues/8) | 
-| Stretch | ❌ |  | [ST7735 LCD device driver implementation](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/issues/9) | 
-| Stretch | ❌ |  | [User-space client is modified to use the LCD device](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/issues/10) | 
+| Stretch | ❌ |  | [ST7735 LCD device driver implementation](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/issues/10) | 
+| Stretch | ❌ |  | [User-space client is modified to use the LCD device](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/issues/11) | 
 
 # Status Icons
 Please use these status icons for the status column:
