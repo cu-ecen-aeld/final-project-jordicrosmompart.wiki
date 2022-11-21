@@ -6,8 +6,9 @@
 | Sprint 1 | ✔️ | Guruprashanth Krishnakumar | [Enable UARTs 1, 4 and 5 on Beaglebone Black](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/issues/3) | 
 | Sprint 2 | ✔️ | Guruprashanth Krishnakumar | [Enable UARTs 1, 4 and 5 on Beaglebone Black](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/issues/12) | 
 | Sprint 2 | ✔️ | Guruprashanth Krishnakumar | [UART device driver implementation](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/issues/4) | 
-| Sprint 2 | ➕ | Jordi Cros Mompart | [HM-11 BLE device driver implementation](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/issues/5) | 
-| Sprint 3 | ❌ | Guruprashanth Krishnakumar | [User-space server socket application implementation](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/issues/6) | 
+| Sprint 2 | ✔️ | Jordi Cros Mompart | [HM-11 BLE device driver implementation - User-space interfacing](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/issues/5) | 
+| Sprint 3 | ➕ | Guruprashanth Krishnakumar | [User-space server socket application implementation](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/issues/6) |
+| Sprint 3 | ➕ | Jordi Cros Mompart | [HM-11 BLE device driver implementation - Integration with UART driver] (https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/issues/13) | 
 | Sprint 3 | ❌ | Jordi Cros Mompart | [User-space client socket application implementation](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/issues/7) | 
 | Stretch | ❌ |  | [SPI device driver implementation](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/issues/8) | 
 | Stretch | ❌ |  | [ST7735 LCD device driver implementation](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/issues/10) | 
