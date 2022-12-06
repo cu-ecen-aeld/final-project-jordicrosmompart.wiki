@@ -25,7 +25,7 @@ This project aims to put into practice all the knowledge learned in ECEN 5713 - 
 * To merge all the background in bare-metal software development with the OS concepts learned in this course
 
 ## Block Diagram
-![Final Project block iagram](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/blob/master/wiki/blockdiagram.JPG)
+![Final Project block iagram](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/blob/master/buildroot_server/wiki/blockdiagram.JPG)
 
 # Target Build System
 The build system used for this Project is Buildroot. 
