@@ -3,20 +3,14 @@ This project aims to put into practice all the knowledge learned in ECEN 5713 - 
 ## Required Goals
 * Implement a UART driver
 * Implement a driver for the HM-11 BLE device that makes use of the custom UART driver
-  * Device Discovery
   * Service Discovery
   * Characteristic Discovery
   * Enable/Disable Notification/Indication of any Characteristic
-  * Read/Write operations
 * User-space software 
   * Uses file operations to interact with the HM-11 driver
   * Establishes connection with a Suunto Smart Sensor
   * Forwards measurements received by the HM-11 driver to another system over a socket-based TCP connection
     * The other system prints the received data over UART
-## Stretch Goals
-* Implement an SPI driver
-* Implement a driver for the ST7735 LCD that makes use of the custom SPI driver
-* The LCD is updated through user-space file operations to show the last heart rate measurement received through the TCP communication
 
 ## Project Motivations
 * To improve our skills in Linux Device Drivers by implementing a driver for physical modules from scratch
@@ -60,11 +54,11 @@ Does not apply
 # Group Overview
 * Guruprashanth Krishnakumar - Embedded Firmware Engineer - (gukr5411@colorado.edu)
   * UART Driver Design and Development
-  * Heart Rate Monitoring Server
+  * Heart Rate Monitoring Client
 * Jordi Cros Mompart - Firmware Engineer with focus on Embedded Systems - (jocr9426@colorado.edu):
   * Buildroot environment bringup
   * HM-11 Driver design and development (file ops interface, communication with UART driver)
-  * Heart Rate Monitoring Client
+  * Heart Rate Monitoring Server
 
 # Schedule Page
 The schedule page can be found at [Schedule](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/wiki/Schedule)
