@@ -17,7 +17,7 @@ Video can be found [here](https://drive.google.com/file/d/1ElH2AkyF2aPOgQ6lXvo4g
 
 ## Lessons Learned
 * Learned how device trees work and how they can be patched.
-* Learned about device-driver matching process done by the kernel based on the compatibility fields.
+* Learned about platform devices/drivers and how the kernel matches them with probe function and compatibility strings.
 * Understood the complexities involved in writing device drivers.
 * Learned how to use various concurrency primitives such as mutexes and semaphores and how to think about various concurrency issues that can possibly write when the drivers are in use and how to handle them.
 * Understood the complexities of dynamic memory management.
