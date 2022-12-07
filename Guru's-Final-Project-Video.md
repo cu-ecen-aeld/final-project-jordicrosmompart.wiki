@@ -2,6 +2,7 @@
 This page provides an overview of Guruprashanth Krishnakumar's contribution to the AESD Final Project
 # Video Outline
 The video covers the following contents:
+Video can be found [here](https://drive.google.com/file/d/1ElH2AkyF2aPOgQ6lXvo4ggBlBqVc9v07/view?usp=share_link):
 * Project overview - Components, Goal, and Individual Work Assigned
 * UART patch to enable UARTs 1,4 and 5 on Beaglebone Black
 * Implementing custom UART driver.
