@@ -65,4 +65,5 @@ The schedule page can be found at [Schedule](https://github.com/cu-ecen-aeld/fin
 
 # Student Video Demos
 [Guruprashanth Krishnakumar](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/wiki/Guru's-Final-Project-Video)
+
 [Jordi Cros Mompart](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/wiki/Jordi's-Final-Project-Video)
