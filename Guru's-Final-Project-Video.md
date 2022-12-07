@@ -2,12 +2,12 @@
 This page provides an overview of Guruprashanth Krishnakumar's contribution to the AESD Final Project
 # Video Outline
 The video covers the following contents:
-Video can be found [here](https://drive.google.com/file/d/1ElH2AkyF2aPOgQ6lXvo4ggBlBqVc9v07/view?usp=share_link):
 * Project overview - Components, Goal, and Individual Work Assigned
 * UART patch to enable UARTs 1,4 and 5 on Beaglebone Black
 * Implementing custom UART driver.
 * Interfacing HM-11 with the UART driver for the IOCTL commands.
 * Implementation demonstration.
+Video can be found [here](https://drive.google.com/file/d/1ElH2AkyF2aPOgQ6lXvo4ggBlBqVc9v07/view?usp=share_link)
 ## Challenges
 * Enabling UART on Beaglebone Black was challenging because the device tree source has been changed in the latest BeagleBone repo. Identifying the sources of change and why the existing patches do not work was very challenging. Finally, older version of the repo was used for compatibility.
 * Handling the several concurrency issues present in the sample UART driver leveraged was hard. Some concurrency issues include race condition in the read function when it wake up in the wake queue and the lack of locking in the write function which could cause mixing up of messages if multiple processes tried to write to the same UART at the same time.
