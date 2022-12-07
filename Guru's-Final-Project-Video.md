@@ -7,6 +7,7 @@ The video covers the following contents:
 * Implementing custom UART driver.
 * Interfacing HM-11 with the UART driver for the IOCTL commands.
 * Implementation demonstration.
+
 Video can be found [here](https://drive.google.com/file/d/1ElH2AkyF2aPOgQ6lXvo4ggBlBqVc9v07/view?usp=share_link)
 ## Challenges
 * Enabling UART on Beaglebone Black was challenging because the device tree source has been changed in the latest BeagleBone repo. Identifying the sources of change and why the existing patches do not work was very challenging. Finally, older version of the repo was used for compatibility.
