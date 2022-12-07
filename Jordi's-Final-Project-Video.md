@@ -2,6 +2,7 @@
 This page provide's an overview of Jordi Cros Mompart's contribution to the AESD Final Project
 # Video Outline
 Video link: https://drive.google.com/file/d/17RAjoL-ew7cvpU-F1oKjYd-ookR_MqKL/view?usp=sharing
+
 The video covers the following contents:
 * Project overview - Components, Goal, and Individual Work Assigned
 * Buildroot setup for server BeagleBone
