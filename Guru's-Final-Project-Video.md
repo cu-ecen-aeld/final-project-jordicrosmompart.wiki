@@ -4,7 +4,7 @@ This page provides an overview of Guruprashanth Krishnakumar's contribution to t
 The video covers the following contents:
 * Project overview - Components, Goal, and Individual Work Assigned
 * UART patch to enable UARTs 1,4 and 5 on Beaglebone Black
-* Implementing custom UART driver.
+* Implementing custom UART driver (focus on modifications done to the [sample](https://alexrhodes.io/blog/post/22/) driver).
 * Interfacing HM-11 with the UART driver for the IOCTL commands.
 * Implementation demonstration.
 
